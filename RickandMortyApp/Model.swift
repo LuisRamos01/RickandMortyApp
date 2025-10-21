@@ -7,12 +7,11 @@
 
 import Foundation
 
-struct   characterResponse: Codable {
-    let results: [character]
+struct CharacterResponse: Codable {
+    let results: [Character]
 }
 
-struct character: Codable, Identifiable {
-    
+struct Character: Codable, Identifiable {
     let id: Int
     let name: String
     let image: String
